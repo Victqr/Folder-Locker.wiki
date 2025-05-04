@@ -6,13 +6,13 @@ Welkom bij de officiële wiki van **Folder Locker**, een lokale Python-applicati
 
 ## 📂 Inhoud
 
-* [[🔐 Overzicht](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-overzicht)]
-* [[🚀 Installatie](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-installatie)]
-* [[🧠 Gebruik](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-gebruik)]
-* [[📁 Wat wordt gelockt?](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-wat-wordt-gelockt)]
-* [[❓ Veelgestelde vragen (FAQ)](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-veelgestelde-vragen-faq)]
-* [[🛣 Roadmap](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-roadmap)]
-* [[👨‍💼 Developer Info](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-developer-info)]
+* 🔐 Overzicht
+* 🚀 Installatie
+* 🧠 Gebruik
+* 📁 Wat wordt gelockt?
+* ❓ Veelgestelde vragen (FAQ)
+* 🛣 Roadmap
+* 👨‍💼 Developer Info
 
 ---
 
