@@ -125,8 +125,8 @@ Hieronder een overzicht van geplande functies en verbeteringen:
 **Programmeertaal:** Python 3.10+
 **Belangrijkste libraries:**
 
-* [[CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)](https://github.com/TomSchimansky/CustomTkinter) – moderne UI
-* [[cryptography](https://cryptography.io/en/latest/)](https://cryptography.io/en/latest/) – veilige AES-encryptie via Fernet
+* [[CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)] – moderne UI
+* [[cryptography](https://cryptography.io/en/latest/)] – veilige AES-encryptie via Fernet
 * Pillow – beeldverwerking voor profielfoto’s
 
 **Encryptie:**
