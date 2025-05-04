@@ -1,18 +1,18 @@
 # 🔐 Folder Locker (WIP) – Wiki Home
 
-Welkom bij de officiële wiki van **Folder Locker**, een lokale Python-applicatie waarmee je folders op een veilige manier kunt vergrendelen met een wachtwoord, zonder internet of servers. Volledig lokaal, stijlvol en functioneel. Ontwikkeld met 💙 door @Victqr(https://github.com/Victqr).
+Welkom bij de officiële wiki van **Folder Locker**, een lokale Python-applicatie waarmee je folders op een veilige manier kunt vergrendelen met een wachtwoord, zonder internet of servers. Volledig lokaal, stijlvol en functioneel. Ontwikkeld met 💙 door [[@Victqr](https://github.com/Victqr)].
 
 ---
 
 ## 📂 Inhoud
 
-* [[🔐 Overzicht](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-overzicht)](#-overzicht)
-* [[🚀 Installatie](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-installatie)](#-installatie)
-* [[🧠 Gebruik](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-gebruik)](#-gebruik)
-* [[📁 Wat wordt gelockt?](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-wat-wordt-gelockt)](#-wat-wordt-gelockt)
-* [[❓ Veelgestelde vragen (FAQ)](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-veelgestelde-vragen-faq)](#-veelgestelde-vragen-faq)
-* [[🛣 Roadmap](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-roadmap)](#-roadmap)
-* [[👨‍💼 Developer Info](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-developer-info)](#-developer-info)
+* [[🔐 Overzicht](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-overzicht)]
+* [[🚀 Installatie](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-installatie)]
+* [[🧠 Gebruik](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-gebruik)]
+* [[📁 Wat wordt gelockt?](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-wat-wordt-gelockt)]
+* [[❓ Veelgestelde vragen (FAQ)](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-veelgestelde-vragen-faq)]
+* [[🛣 Roadmap](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-roadmap)]
+* [[👨‍💼 Developer Info](https://chatgpt.com/c/6817dc7d-a2f0-8009-ba55-318596e5f887#-developer-info)]
 
 ---
 
