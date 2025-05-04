@@ -1,6 +1,6 @@
 # 🔐 Folder Locker (WIP) – Wiki Home
 
-Welkom bij de officiële wiki van **Folder Locker**, een lokale Python-applicatie waarmee je folders op een veilige manier kunt vergrendelen met een wachtwoord, zonder internet of servers. Volledig lokaal, stijlvol en functioneel. Ontwikkeld met 💙 door [[@Victqr](https://github.com/Victqr)](https://github.com/Victqr).
+Welkom bij de officiële wiki van **Folder Locker**, een lokale Python-applicatie waarmee je folders op een veilige manier kunt vergrendelen met een wachtwoord, zonder internet of servers. Volledig lokaal, stijlvol en functioneel. Ontwikkeld met 💙 door @Victqr(https://github.com/Victqr).
 
 ---
 
